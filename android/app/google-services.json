@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864420827667",
+    "project_id": "samfashionstore-317bf",
+    "storage_bucket": "samfashionstore-317bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864420827667:android:40ddcbadb1c4ed37a8a5e6",
+        "android_client_info": {
+          "package_name": "com.example.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKO4dLNy_xXUZo_mNQXnkpQ2lup9fevkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
